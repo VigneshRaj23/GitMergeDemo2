@@ -10,9 +10,15 @@ void AlignFeature()
     printf("Align Feature Enabled\n");
 }
 
+void BugFix()
+{
+    printf("Temperature bug fixed\n");
+}
+
 int main()
 {
-    AlignFeature();
     PrintVersion();
+    AlignFeature();
+    BugFix();
     return 0;
 }
